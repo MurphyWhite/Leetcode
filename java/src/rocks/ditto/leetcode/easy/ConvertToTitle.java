@@ -23,6 +23,6 @@ public class ConvertToTitle {
 
     public static void main(String[] args) {
         ConvertToTitle convertToTitle = new ConvertToTitle();
-        convertToTitle.convertToTitle(676);
+        System.out.println(convertToTitle.convertToTitle(676));
     }
 }
