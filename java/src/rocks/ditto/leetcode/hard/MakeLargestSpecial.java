@@ -1,7 +1,6 @@
 package src.rocks.ditto.leetcode.hard;
 
 import java.util.ArrayList;
-import java.util.Collection;
 import java.util.Collections;
 import java.util.List;
 
@@ -53,6 +52,6 @@ public class MakeLargestSpecial {
 
     public static void main(String[] args) {
         MakeLargestSpecial makeLargestSpecial = new MakeLargestSpecial();
-        System.out.println(makeLargestSpecial.makeLargestSpecial(""));
+        System.out.println(makeLargestSpecial.makeLargestSpecial("111000"));
     }
 }
