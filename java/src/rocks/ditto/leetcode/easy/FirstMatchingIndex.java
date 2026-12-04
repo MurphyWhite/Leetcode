@@ -11,24 +11,19 @@ public class FirstMatchingIndex {
         if (s == null || s.length() == 0) {
             return -1;
         }
-        if (s.length() == 1) {
-            return 0;
-        }
-
-        int i = 0;
-        int j = s.length() - 1;
-        while (i < j) {
-            if (s.charAt(i) == s.charAt(j)) {
+        for (int i = 0; i <= s.length() / 2; i++) {
+            if (s.charAt(i) == s.charAt(s.length() - 1 - i)) {
                 return i;
             }
-            i++;
-            j--;
         }
-        if (i == j) {
-            return i;
-        } else {
-            return -1;
-        }
+        return -1;
     }
-
+    
+    public static void main(String[] args) {
+        FirstMatchingIndex firstMatchingIndex = new FirstMatchingIndex();
+        System.out.println(firstMatchingIndex.firstMatchingIndex("abca"));
+        System.out.println(firstMatchingIndex.firstMatchingIndex("abc"));
+        System.out.println(firstMatchingIndex.firstMatchingIndex("a"));
+        System.out.println(firstMatchingIndex.firstMatchingIndex(""));
+    }
 }
