@@ -11,10 +11,14 @@ public class FirstMatchingIndex {
         if (s == null || s.length() == 0) {
             return -1;
         }
-        for (int i = 0; i <= s.length() / 2; i++) {
-            if (s.charAt(i) == s.charAt(s.length() - 1 - i)) {
-                return i;
+        int left = 0;
+        int right = s.length() - 1;
+        while (left <= right) {
+            if (s.charAt(left) == s.charAt(right)) {
+                return left;
             }
+            left++;
+            right--;
         }
         return -1;
     }
